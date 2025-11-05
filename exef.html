@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>React Basics</title>
+  </head>
+  <body>
+    <div class="js-container"></div>
+
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script type="text/babel">
+        let cost ;
+          cost = 1*10+2*8
+          console.log(cost);
+          let A = 10;
+          let B = 5;
+          let C = A + B;
+
+        const div = (
+            <>
+              
+                   <p>Product Cost: ${A}</p> 
+                   <p>Shipping Cost: ${B}</p>
+                   <p>Total Cost: ${C}</p>
+                   <button>Place your order</button>
+
+                    <p>Cotton socks</p>
+                    <p>Price:$10</p>
+                    <p>Product cost:${cost}</p>
+                    <button>Add to Cart</button>
+                    
+            
+            </>
+           
+        
+        );
+      
+      const container = document.querySelector('.js-container');
+      ReactDOM.createRoot(container).render(div);
+      
+    </script>
+  </body>
+</html>
